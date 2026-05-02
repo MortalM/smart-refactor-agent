@@ -1,0 +1,5 @@
+Python 3.9+
+
+DeepSeek API
+
+tree-sitter (可选扩展)
